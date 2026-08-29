@@ -30,6 +30,7 @@ been broken in its own specific way.
 [chrisbrock.io](https://chrisbrock.io) &nbsp;·&nbsp;
 [LinkedIn](https://linkedin.com/in/chrisaustinbrock) &nbsp;·&nbsp;
 [Substack](https://cbrock84.substack.com) &nbsp;·&nbsp;
+[keelgrc.com](https://keelgrc.com) &nbsp;·&nbsp;
 cb@chrisbrock.io
 
 <sub>Started building websites at twelve, in the mid-nineties, about WWF wrestling and Porsches I
