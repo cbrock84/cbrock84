@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ## Chris Brock
 
 CIO in Atlanta, and 25+ years in technology before and through that — infrastructure, security and
