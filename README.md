@@ -6,6 +6,14 @@ CIO in Atlanta, with 25+ years in technology: infrastructure, security and compl
 
 I publish what I've picked up doing that work. Some of it is code, some of it is a checklist, and a lot of it is just what I'd tell you if you called and asked. If any of it saves you a month, it did its job.
 
+### What I build with
+
+[![Python, TypeScript, React, Next.js, Astro, Tailwind CSS, Cloudflare, Node.js, PostgreSQL, Docker, Vite, and GitHub Actions](assets/technology-icons.svg)](https://github.com/tandpfun/skill-icons)
+
+AI tools & protocols
+
+![Claude Code](assets/claude-code.svg) ![Codex](assets/codex.svg) ![MCP](assets/mcp.svg) ![Grok](assets/grok.svg)
+
 ### Projects
 
 [![headcount: an agent organization structured as a company](assets/headcount.svg)](https://github.com/cbrock84/headcount)
