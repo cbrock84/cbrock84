@@ -18,9 +18,15 @@ AI tools & protocols
 
 [![headcount: an agent organization structured as a company](assets/headcount.svg)](https://github.com/cbrock84/headcount)
 
-Departments install independently, agents own non-overlapping paths, and that split is enforced in CI.
+Business skills for AI assistants, organized like a company. Install only the departments you need.
 
 [Explore headcount](https://github.com/cbrock84/headcount) · [Interactive org chart](https://cbrock84.github.io/headcount/)
+
+[![heardback: in-app feedback that tells people when their report ships](assets/heardback.svg)](https://github.com/cbrock84/heardback)
+
+A ? button for your web app: screenshot and markup, a triage board, and one email to the reporter when the fix goes live. MIT, runs on Node or Cloudflare.
+
+[Explore heardback](https://github.com/cbrock84/heardback) · [Try the demo](https://heardback-demo.chrisbrockllc.com)
 
 ### What I work on
 
