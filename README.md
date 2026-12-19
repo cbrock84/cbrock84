@@ -2,7 +2,7 @@
 
 ## Chris Brock
 
-CIO in Atlanta, with 25+ years in technology: infrastructure, security and compliance, development, ecommerce, and data. Mostly at companies where technology was underinvested and had to start carrying growth.
+Chief Data & AI Officer at Drummond in Atlanta, and a CIO for more than a decade before that, with 25+ years in technology: infrastructure, security and compliance, development, ecommerce, and data. Mostly at companies where technology was underinvested and had to start carrying growth.
 
 I publish what I've picked up doing that work. Some of it is code, some of it is a checklist, and a lot of it is just what I'd tell you if you called and asked. If any of it saves you a month, it did its job.
 
